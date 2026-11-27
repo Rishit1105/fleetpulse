@@ -1,0 +1,9 @@
+{
+  "name": "fleetpulse-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "python -m http.server 5173 --bind 127.0.0.1 --directory web",
+    "check:environment": "node tools/check-environment.cjs"
+  }
+}

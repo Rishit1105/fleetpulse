@@ -1,0 +1,9 @@
+.reference/
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+playwright-report/
+.venv/
+FleetPulse_Frontend.zip
